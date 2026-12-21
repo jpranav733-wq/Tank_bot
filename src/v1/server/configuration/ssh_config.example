@@ -1,0 +1,9 @@
+Host rover-jetson
+    HostName 192.168.50.20
+    User rover
+    IdentityFile ~/.ssh/rover_ed25519
+    IdentitiesOnly yes
+    StrictHostKeyChecking yes
+    ServerAliveInterval 3
+    ServerAliveCountMax 2
+    ExitOnForwardFailure yes

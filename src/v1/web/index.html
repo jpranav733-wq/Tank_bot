@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tank bot · Operator</title><link rel="stylesheet" href="style.css">
+<header><strong>⬡ &nbsp; TANK BOT</strong><b id="mode">OFFLINE</b><span id="state" role="status">Disconnected</span><button id="stop">Emergency stop · Space</button></header>
+<main>
+<form id="login"><input id="token" type="password" autocomplete="current-password" aria-label="Password" placeholder="Password" required><button>Connect</button></form>
+<div id="reason" role="alert">Connect through the SSH tunnel.</div>
+<div class="grid">
+<section><h2>Digital twin <button id="home">Reset view</button></h2>
+<canvas tabindex="0" aria-label="Rover model. Drag or use arrow keys to rotate. Plus and minus zoom."></canvas><small id="hint">Drag to orbit · Scroll to zoom</small></section>
+<section><h2>Cameras</h2><div class="cams"><figure>Front<img id="front" alt="Offline"></figure><figure>Material<img id="material" alt="Offline"></figure></div>
+<h2>Telemetry</h2><pre id="data">Waiting for controller</pre></section>
+<section><h2>Drive · Hold to move <button id="enable" disabled>Enable</button></h2>
+<div id="pad"><button data-k="w">W ↑</button><button data-k="a">A ←</button><button data-k="s">S ↓</button><button data-k="d">D →</button></div></section>
+<section><h2>Material handling</h2><div id="tools"><button data-k="c">C · Conveyor + elevator</button><button data-k="r">R · Raise</button><button data-k="f">F · Lower</button></div><small>10% command limit · Hold to run · Release to stop</small></section>
+</div></main><script src="controls.js"></script><script type="module" src="digital_twin.js"></script></html>

@@ -1,0 +1,12 @@
+{
+  "verified": false,
+  "driver_models": null,
+  "driver_modes": null,
+  "motor_voltage_and_current_limits": null,
+  "gpio_assignments": null,
+  "encoder_type_and_resolution": null,
+  "gear_ratios": null,
+  "actuator_stroke_and_limits": null,
+  "track_geometry": null,
+  "physical_stop_circuit": null
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "esp32",
+  "port": 8765,
+  "serial_device": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_YOUR_BOARD-if00",
+  "hardware": {
+    "verified": false,
+    "protocol": "caterpillar",
+    "has_encoders": false,
+    "driver_models": "Cytron PWM+DIR (ESP32-S3: MD1 Tracks AN1/2=10,11 IN1/2=4,5 INVERT={true,false}; MD2 Actuator 12/6, Conv+Elev shared 13/7)",
+    "max_track_rpm": 80.0,
+    "max_mech_rpm": 60.0,
+    "wheel_separation_units": 1.0,
+    "conveyor_speed_pct": 100,
+    "elevator_speed_pct": 100,
+    "actuator_speed_pct": 100
+  }
+}
